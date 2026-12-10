@@ -20,7 +20,7 @@ magenta, with a copper accent.
   preview can be a muted looping clip that plays only on screen.
 - **Additional projects:** an "Appendix" carousel of compact cards that scrolls
   sideways, with previous/next buttons, a position counter, and a progress rail.
-- **Skills:** drawn as the pin configuration of a DIP-22 "NAP-07" chip, with
+- **Skills:** drawn as the pin configuration of a DIP-24 "NAP-07" chip, with
   pin groups that highlight together.
 - **Contact:** a large display heading, an email address you can copy, and live
   Hanoi time.

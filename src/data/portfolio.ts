@@ -42,12 +42,13 @@ export const technicalSkillGroups: TechnicalSkillGroup[] = [
   {
     id: "languages",
     title: "Languages",
-    skills: ["C", "C++", "Python", "Bash", "JavaScript", "TypeScript", "SQL"],
+    skills: ["C", "C++", "Verilog", "Python", "Bash", "JavaScript", "TypeScript", "SQL"],
   },
   {
     id: "software-tooling",
     title: "Software & tooling",
     skills: [
+      "Yosys / nextpnr",
       "ROS 2",
       "Gazebo",
       "Docker",
@@ -63,6 +64,7 @@ export const technicalSkillGroups: TechnicalSkillGroup[] = [
 /** Intrinsic preview dimensions, used to reserve layout space. */
 export const projectImageSizes: Record<string, [number, number]> = {
   "uav-simulation-3d": [1168, 772],
+  "tangnano9k-uart-pwm": [1024, 576],
   "snake-xenzia-stm32": [909, 682],
   vnmint: [1267, 798],
   "audio-amplifier-pcb-kicad": [2285, 1428],
@@ -94,6 +96,32 @@ export const projects: PortfolioProject[] = [
     ],
   },
   {
+    id: "tangnano9k-uart-pwm",
+    title: "Tang Nano 9K UART PWM",
+    description:
+      "A Verilog LED brightness controller for the Tang Nano 9K FPGA. It pairs a 115200-baud UART transceiver with a double-buffered 1 kHz PWM core, verified with self-checking Icarus Verilog testbenches and built with Yosys and nextpnr at 132.9 MHz in 184 LUTs.",
+    technologies: [
+      "Verilog",
+      "Tang Nano 9K",
+      "UART",
+      "Yosys / nextpnr",
+      "Icarus Verilog",
+    ],
+    image: "/projects/tangnano9k-uart-pwm-poster.jpg",
+    imageAlt:
+      "Sipeed Tang Nano 9K FPGA board glowing with PWM-dimmed LEDs in front of a PuTTY serial terminal echoing typed brightness digits",
+    video: "/projects/tangnano9k-uart-pwm-preview.mp4",
+    imagePosition: "center",
+    imageStatus: "RUNNING // GW1NR-9",
+    domain: "FPGA · RTL design",
+    links: [
+      {
+        label: "Source code",
+        href: "https://github.com/phongna07/tangnano9k-uart-pwm",
+      },
+    ],
+  },
+  {
     id: "snake-xenzia-stm32",
     title: "Snake Xenzia STM32",
     description:
@@ -117,6 +145,25 @@ export const projects: PortfolioProject[] = [
     ],
   },
   {
+    id: "audio-amplifier-pcb-kicad",
+    title: "Audio Amplifier PCB",
+    description:
+      "A mono LM386 amplifier board designed in KiCad for a VinUniversity circuits lab. It sums a 3.5 mm stereo input to mono, sets the gain to about 50, filters the supply with an RC network, and drives a 4 Ω / 3 W speaker.",
+    technologies: ["KiCad 10", "LM386", "Schematic capture", "PCB layout"],
+    image: "/projects/audio-amplifier-pcb.jpg",
+    imageAlt:
+      "3D render of the assembled LM386 amplifier PCB with capacitors, a trimmer potentiometer, and a 3.5 mm audio jack",
+    imagePosition: "center",
+    imageStatus: "RENDER // KICAD 3D",
+    domain: "Hardware · PCB design",
+    links: [
+      {
+        label: "Source code",
+        href: "https://github.com/phongna07/audio-amplifier-pcb-kicad",
+      },
+    ],
+  },
+  {
     id: "vnmint",
     title: "VnMint",
     description:
@@ -135,25 +182,6 @@ export const projects: PortfolioProject[] = [
       {
         label: "Source code",
         href: "https://github.com/phongna07/vnmint",
-      },
-    ],
-  },
-  {
-    id: "audio-amplifier-pcb-kicad",
-    title: "Audio Amplifier PCB",
-    description:
-      "A mono LM386 amplifier board designed in KiCad for a VinUniversity circuits lab. It sums a 3.5 mm stereo input to mono, sets the gain to about 50, filters the supply with an RC network, and drives a 4 Ω / 3 W speaker.",
-    technologies: ["KiCad 10", "LM386", "Schematic capture", "PCB layout"],
-    image: "/projects/audio-amplifier-pcb.jpg",
-    imageAlt:
-      "3D render of the assembled LM386 amplifier PCB with capacitors, a trimmer potentiometer, and a 3.5 mm audio jack",
-    imagePosition: "center",
-    imageStatus: "RENDER // KICAD 3D",
-    domain: "Hardware · PCB design",
-    links: [
-      {
-        label: "Source code",
-        href: "https://github.com/phongna07/audio-amplifier-pcb-kicad",
       },
     ],
   },

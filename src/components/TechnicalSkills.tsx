@@ -58,7 +58,7 @@ export default function TechnicalSkills() {
               My technical <em>skills.</em>
             </>
           }
-          aside="A balanced toolkit spanning embedded hardware and PCB design, programming, robotics simulation, and the software that turns system data into useful interfaces."
+          aside="A balanced toolkit spanning embedded hardware, FPGA and PCB design, systems programming, robotics simulation, and the software that turns system data into useful interfaces."
         />
 
         <div className="skills__grid">

@@ -31,7 +31,7 @@ export const viewport: Viewport = {
 
 const title = "Nguyen Anh Phong | Electrical Engineering Portfolio";
 const description =
-  "Selected embedded systems and electrical engineering projects by Nguyen Anh Phong.";
+  "Selected embedded systems, FPGA, and electrical engineering projects by Nguyen Anh Phong.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(
