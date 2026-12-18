@@ -19,7 +19,7 @@ export default function ProjectList() {
               Selected <em>projects.</em>
             </>
           }
-          aside="A focused selection of completed work across robotics simulation, FPGA RTL design, embedded firmware, circuit design, and Linux systems."
+          aside="A focused selection of completed work across robotics, FPGA RTL design, embedded firmware, circuit design, and Linux systems."
         />
 
         <div className="project-list">

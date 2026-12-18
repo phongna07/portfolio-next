@@ -64,6 +64,7 @@ export const technicalSkillGroups: TechnicalSkillGroup[] = [
 /** Intrinsic preview dimensions, used to reserve layout space. */
 export const projectImageSizes: Record<string, [number, number]> = {
   "uav-simulation-3d": [1168, 772],
+  "esp32-ackermann-rc-car": [1400, 946],
   "tangnano9k-uart-pwm": [1024, 576],
   "snake-xenzia-stm32": [909, 682],
   vnmint: [1267, 798],
@@ -92,6 +93,36 @@ export const projects: PortfolioProject[] = [
       {
         label: "Source code",
         href: "https://github.com/phongna07/uav-simulation-3d",
+      },
+    ],
+  },
+  {
+    id: "esp32-ackermann-rc-car",
+    title: "ESP32 Ackermann RC Car",
+    description:
+      "A 3D-printed RC car designed from scratch in Autodesk Fusion, with simulation-tuned Ackermann steering (~71 %) on bearing-mounted split kingpins. ESP-IDF/FreeRTOS firmware serves a phone gamepad over a WiFi WebSocket and runs a 100 Hz control loop with an electronic differential, link failsafe, and low-battery cut-off.",
+    technologies: [
+      "ESP32",
+      "ESP-IDF",
+      "FreeRTOS",
+      "WebSocket",
+      "Autodesk Fusion",
+      "3D printing",
+    ],
+    image: "/projects/esp32-ackermann-rc-car.jpg",
+    imageAlt:
+      "3D-printed RC car with an ESP32 board, servo-driven Ackermann front steering, two 18650 cells, and yellow-rimmed wheels on a wooden floor",
+    imagePosition: "center",
+    imageStatus: "BUILT // 2S · 460 G",
+    domain: "Robotics · Embedded + CAD",
+    links: [
+      {
+        label: "Source code",
+        href: "https://github.com/phongna07/esp32-ackermann-rc-car",
+      },
+      {
+        label: "3D model",
+        href: "https://phongna07.github.io/esp32-ackermann-rc-car/viewer/",
       },
     ],
   },
