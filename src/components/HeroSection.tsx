@@ -56,8 +56,8 @@ export default function HeroSection() {
                 <Image
                   src="/avatar.jpg"
                   alt="Portrait of Nguyen Anh Phong"
-                  width={1530}
-                  height={2049}
+                  width={1254}
+                  height={1254}
                   priority
                   sizes="(max-width: 900px) 60vw, 320px"
                 />
